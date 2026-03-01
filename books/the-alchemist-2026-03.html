@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>The Alchemist • Tales and Tea with Tee</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1C2D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CDN). Replace with local by swapping href/src to /assets/... if preferred. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/animations.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <div data-include="/components/navbar.html"></div>
+
+  
+<main class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+          <div>
+            <div class="small text-muted">March 2026 selection</div>
+            <h1 class="brand-serif mb-0">The Alchemist</h1>
+          </div>
+          <div class="text-end">
+            <div class="small text-muted">BookID</div>
+            <div id="bookId" class="fw-semibold">B2026-03</div>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-md-4 text-center">
+            <img class="img-fluid shadow-lg rounded-4" src="/assets/images/books/current-book.jpg" alt="The Alchemist cover (replace image)">
+            <div class="small text-muted mt-2">Replace with the actual cover image</div>
+          </div>
+          <div class="col-md-8">
+            <span class="badge text-bg-dark mb-3">March 2026</span>
+            <p class="text-muted mb-4">Paulo Coelho</p>
+
+            <h2 class="brand-serif h4 mb-2">Why this book</h2>
+            <p class="mb-4">
+              A story about listening — to life, to longing, and to the quiet pull of purpose.
+              We’ll explore calling, courage, faith, and what it means to pursue a “Personal Legend” with wisdom.
+            </p>
+
+            <div class="card p-3 shadow-sm">
+              <div class="row g-2 align-items-center">
+                <div class="col-sm-6">
+                  <div class="small text-muted">Next discussion</div>
+                  <div class="fw-semibold">March 28, 2026</div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="small text-muted">Rhythm</div>
+                  <div class="fw-semibold">Last Saturday monthly</div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="divider my-4">
+
+            <h2 class="brand-serif h4 mb-2">Discussion prompts</h2>
+            <ul class="mb-0">
+              <li>What is the book suggesting about destiny vs. choice?</li>
+              <li>Which moment felt most “true” to you?</li>
+              <li>What did you learn about fear from the story?</li>
+            </ul>
+          </div>
+        </div>
+
+        <div data-include="/components/review-form.html"></div>
+
+        <section class="mt-5">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-3">
+            <div>
+              <h2 class="brand-serif h4 mb-1">Member reviews</h2>
+              <p class="text-muted mb-0">Reviews will appear here after submission.</p>
+            </div>
+          </div>
+
+          <div data-include="/components/review-card.html"></div>
+
+          <div class="row" id="bookReviewsList">
+            <div class="col-12">
+              <div class="alert alert-light border">
+                To load reviews here, configure the Apps Script URL in <code>/assets/js/config.js</code>.
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div data-include="/components/footer.html"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/components.js"></script>
+
+<script src="/assets/js/reviews.js"></script>
+</body>
+</html>

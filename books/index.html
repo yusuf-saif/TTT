@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Books • Tales and Tea with Tee</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1C2D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CDN). Replace with local by swapping href/src to /assets/... if preferred. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/animations.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <div data-include="/components/navbar.html"></div>
+
+  
+<main class="py-5">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4">
+      <div>
+        <h1 class="brand-serif mb-2">Books</h1>
+        <p class="text-muted mb-0">Monthly selections and archive.</p>
+      </div>
+      <a class="btn btn-outline-dark btn-sm" href="/books/book-template.html">Open book template</a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <a class="text-decoration-none" href="/books/the-alchemist-2026-03.html">
+          <div class="card p-4 shadow-sm h-100">
+            <span class="badge text-bg-dark align-self-start mb-3">March 2026</span>
+            <h2 class="h5 brand-serif mb-1">The Alchemist</h2>
+            <p class="text-muted mb-3">Paulo Coelho</p>
+            <p class="mb-0">A story about destiny, purpose, and listening to the language of the world.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="alert alert-light border mt-5 mb-0">
+      <strong>Monthly workflow:</strong> duplicate <code>book-template.html</code>, set the BookID, and update the homepage selection.
+    </div>
+  </div>
+</main>
+
+
+  <div data-include="/components/footer.html"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/components.js"></script>
+
+
+</body>
+</html>

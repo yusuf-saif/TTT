@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Book Template • Tales and Tea with Tee</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1C2D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CDN). Replace with local by swapping href/src to /assets/... if preferred. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/animations.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <div data-include="/components/navbar.html"></div>
+
+  
+<main class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+          <div>
+            <div class="small text-muted">Book page template</div>
+            <h1 class="brand-serif mb-0">[Book Title]</h1>
+          </div>
+          <div class="text-end">
+            <div class="small text-muted">BookID</div>
+            <div id="bookId" class="fw-semibold">BYYYY-MM</div>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-md-4 text-center">
+            <img class="img-fluid shadow-lg rounded-4" src="/assets/images/books/current-book.jpg" alt="Book cover">
+            <div class="small text-muted mt-2">Replace cover image</div>
+          </div>
+          <div class="col-md-8">
+            <span class="badge text-bg-dark mb-3">Month Year Selection</span>
+            <p class="text-muted mb-4">Author Name</p>
+
+            <h2 class="brand-serif h4 mb-2">Why this book</h2>
+            <p>Write a short paragraph about why you selected it and what themes to look out for.</p>
+
+            <h2 class="brand-serif h4 mt-4 mb-2">Meeting</h2>
+            <p><strong>Last Saturday of the month</strong> — date & details shared with members.</p>
+
+            <hr class="divider my-4">
+
+            <h2 class="brand-serif h4 mb-2">Discussion prompts</h2>
+            <ul class="mb-0">
+              <li>What did the book reveal about purpose?</li>
+              <li>Which scene stayed with you — and why?</li>
+              <li>What would you challenge in the author’s worldview?</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Review form component -->
+        <div data-include="/components/review-form.html"></div>
+
+        <section class="mt-5">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-3">
+            <div>
+              <h2 class="brand-serif h4 mb-1">Member reviews</h2>
+              <p class="text-muted mb-0">Reviews will appear here after submission.</p>
+            </div>
+          </div>
+
+          <div data-include="/components/review-card.html"></div>
+
+          <div class="row" id="bookReviewsList">
+            <div class="col-12">
+              <div class="alert alert-light border">
+                To load reviews here, configure the Apps Script URL in <code>/assets/js/config.js</code>.
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div data-include="/components/footer.html"></div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/components.js"></script>
+
+<script src="/assets/js/reviews.js"></script>
+</body>
+</html>

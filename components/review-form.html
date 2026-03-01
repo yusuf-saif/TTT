@@ -1,0 +1,60 @@
+<!-- components/review-form.html -->
+<section class="mt-5">
+  <div class="card p-4 shadow-sm">
+    <div class="d-flex align-items-start justify-content-between gap-3 flex-wrap">
+      <div>
+        <h2 class="brand-serif h4 mb-1">Share your reflection</h2>
+        <p class="text-muted mb-0">Keep it thoughtful and kind. Your name will appear with your review.</p>
+      </div>
+      <div class="badge text-bg-dark align-self-start">Private club</div>
+    </div>
+
+    <hr class="divider my-4">
+
+    <form id="reviewForm" novalidate>
+      <input type="hidden" name="bookId" id="bookIdField">
+
+      <!-- Honeypot -->
+      <div class="d-none">
+        <label class="form-label" for="company">Company</label>
+        <input class="form-control" id="company" name="company" autocomplete="off">
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="reviewName">Name</label>
+          <input class="form-control" id="reviewName" name="name" required maxlength="60" placeholder="e.g., Yusuf">
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label" for="reviewRating">Rating</label>
+          <select class="form-select" id="reviewRating" name="rating" required>
+            <option value="" selected disabled>Select</option>
+            <option value="5">★★★★★ (5)</option>
+            <option value="4">★★★★☆ (4)</option>
+            <option value="3">★★★☆☆ (3)</option>
+            <option value="2">★★☆☆☆ (2)</option>
+            <option value="1">★☆☆☆☆ (1)</option>
+          </select>
+          <div class="invalid-feedback">Please select a rating.</div>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label" for="reviewText">Your review</label>
+          <textarea class="form-control" id="reviewText" name="review" rows="5" required minlength="20" maxlength="1200"
+                    placeholder="A few lines about what the book revealed to you..."></textarea>
+          <div class="form-text">20–1200 characters.</div>
+          <div class="invalid-feedback">Please write at least 20 characters.</div>
+        </div>
+
+        <div class="col-12 d-flex align-items-center gap-3 flex-wrap">
+          <button class="btn btn-dark" type="submit" id="reviewSubmitBtn">
+            Submit review
+          </button>
+          <div class="small text-muted" id="reviewStatus" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
